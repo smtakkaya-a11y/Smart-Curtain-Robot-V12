@@ -7,7 +7,7 @@
 
 **DIY Wi-Fi Smart Curtain Robot** built with ultra-affordable off-the-shelf electronics (`ESP32-C3 SuperMini` + `6V Yellow TT Motor` + `DRV8833` + `18650 Battery`) and a **100% support-free, screwless snap-fit 3D-printed enclosure** for standard ceiling curtain tracks.
 
-> **3D Printable Files (`.3mf` & `.stl`):** Download on MakerWorld *(add your MakerWorld model link here)*
+> **3D Printable Files (`.3mf` & `.stl`):[** Download on MakerWorld *(add your MakerWorld model link here)*](https://makerworld.com/tr/models/3818391-smart-curtain-robot-esp32-c3-wi-fi-no-support)
 
 ---
 
